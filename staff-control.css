@@ -55,6 +55,8 @@ h1, h2, h3, p { margin-top: 0; }
 .topbar-product strong { color: var(--ink); font-size: 14px; font-weight: 700; line-height: 1.2; }
 .topbar-product span { max-width: 220px; overflow: hidden; color: var(--muted); font-size: 12px; font-weight: 650; line-height: 1.2; text-overflow: ellipsis; white-space: nowrap; }
 .topbar-actions { margin-left: auto; gap: 10px; }
+.staff-company-select { max-width: min(36vw, 190px); min-height: 38px; padding: 0 6px; border: 1px solid var(--line); border-radius: 10px; color: var(--ink); background: var(--surface); font: inherit; }
+.staff-company-select:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
 .icon-button, .topbar-link {
   min-height: 38px;
   padding: 0 12px;
