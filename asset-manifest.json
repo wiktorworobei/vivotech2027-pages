@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/vivotech2027-pages/static/css/main.20c3dd53.css",
-    "main.js": "/vivotech2027-pages/static/js/main.5bec613f.js",
+    "main.js": "/vivotech2027-pages/static/js/main.8ee82db4.js",
     "static/js/3115.20051193.chunk.js": "/vivotech2027-pages/static/js/3115.20051193.chunk.js",
     "static/js/3686.fb7c28e8.chunk.js": "/vivotech2027-pages/static/js/3686.fb7c28e8.chunk.js",
     "static/css/9708.d35f04bc.chunk.css": "/vivotech2027-pages/static/css/9708.d35f04bc.chunk.css",
@@ -51,7 +51,7 @@
     "static/js/2730.bcefa878.chunk.js": "/vivotech2027-pages/static/js/2730.bcefa878.chunk.js",
     "static/js/9179.cc563246.chunk.js": "/vivotech2027-pages/static/js/9179.cc563246.chunk.js",
     "static/js/5851.deab5326.chunk.js": "/vivotech2027-pages/static/js/5851.deab5326.chunk.js",
-    "static/js/566.3f94b27e.chunk.js": "/vivotech2027-pages/static/js/566.3f94b27e.chunk.js",
+    "static/js/566.98cb5c9f.chunk.js": "/vivotech2027-pages/static/js/566.98cb5c9f.chunk.js",
     "static/js/3352.26bd8726.chunk.js": "/vivotech2027-pages/static/js/3352.26bd8726.chunk.js",
     "static/js/7822.8f12b9d8.chunk.js": "/vivotech2027-pages/static/js/7822.8f12b9d8.chunk.js",
     "static/js/5700.f01cee54.chunk.js": "/vivotech2027-pages/static/js/5700.f01cee54.chunk.js",
@@ -98,6 +98,6 @@
   },
   "entrypoints": [
     "static/css/main.20c3dd53.css",
-    "static/js/main.5bec613f.js"
+    "static/js/main.8ee82db4.js"
   ]
 }
