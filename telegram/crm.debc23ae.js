@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkvivotech_crm_client||=[]).push([[3337],{3337(e,t,a){a.r(t),a.d(t,{default:()=>u}),a(96540);var n=a(20843),r=a(25023),c=a(54744),i=a(141),s=a(74848);function u(){const{user:e}=(0,n.A)();return e?(0,s.jsx)(r.A,{user:e,firmName:e.firmName,onSelect:e=>{(0,i.xm)(e),window.location.hash=c.av[e].path}}):null}}}]);
